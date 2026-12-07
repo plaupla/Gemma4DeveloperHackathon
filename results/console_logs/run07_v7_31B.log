@@ -1,0 +1,260 @@
+10.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.8s 3 0.00s - to python to disable frozen modules.
+10.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.6s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.6s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.6s 7 0.00s - to python to disable frozen modules.
+11.6s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.3s 9 Installing 41 wheels from /kaggle/input/datasets/metric/gemma-4-developer-agent-wheelhouse...
+68.9s 10 Wheelhouse installation complete.
+106.6s 11 Data directory: /kaggle/input/competitions/gemma-4-developer-agent
+106.6s 12 Agent directory: /kaggle/working/sample_submission (model=gemma-4-31b-it-qat-w4a16-ct)
+106.6s 13 Loaded 129 tasks from tasks.jsonl
+106.6s 14 - fastapi_15661 (fastapi/fastapi @ ee22a4b8)
+106.6s 15 - fastapi_15588 (fastapi/fastapi @ cb83b83d)
+106.6s 16 - fastapi_15589 (fastapi/fastapi @ 22b02e26)
+106.6s 17 - fastapi_15030 (fastapi/fastapi @ 48d58ae3)
+106.6s 18 - fastapi_14962 (fastapi/fastapi @ 1e78a36b)
+106.6s 19 Files now in submission:
+106.6s 20 agent.yaml
+106.6s 21 configs/sampling.yaml
+106.6s 22 eval_config.yaml
+106.6s 23 prompts/system.md
+106.6s 24 name: swe_agent
+106.6s 25 model: gemma-4-31b-it-qat-w4a16-ct
+106.6s 26 instruction: !include prompts/system.md
+106.6s 27 tools:
+106.6s 28 - run_command
+106.6s 29 - read_file
+106.6s 30 - edit_file
+106.6s 31 - write_file
+106.6s 32 - get_status
+106.6s 33 - submit_patch
+106.6s 34 generate_content_config: !include configs/sampling.yaml
+106.6s 35 
+109.1s 36 Graph for fastapi/fastapi (fastapi_15661):
+109.1s 37 Nodes: 4263, Edges: 2430
+109.1s 38 
+109.1s 39 Neighbors of 'custom_request_and_route.tutorial002_py310.ValidationErrorLoggingRoute.get_route_handler' (showing up to 5):
+109.1s 40 - fastapi/fastapi;custom_request_and_route.tutorial002_py310.ValidationErrorLoggingRoute
+109.1s 41 - fastapi/fastapi;fastapi.exceptions.HTTPException
+109.1s 42 - fastapi/fastapi;fastapi.exceptions.RequestValidationError
+109.1s 43 
+109.1s 44 Top similar nodes to 'custom_request_and_route.tutorial002_py310.ValidationErrorLoggingRoute.get_route_handler':
+109.1s 45 - custom_request_and_route.tutorial002_an_py310.ValidationErrorLoggingRoute.get_route_handler (similarity=1.0000)
+109.1s 46 - fastapi.routing.APIRouter.__init__ (similarity=0.9996)
+109.1s 47 - fastapi.applications.FastAPI.setup (similarity=0.9993)
+109.1s 48 - custom_request_and_route.tutorial002_an_py310.ValidationErrorLoggingRoute (similarity=0.9991)
+109.1s 49 - custom_request_and_route.tutorial002_py310.ValidationErrorLoggingRoute (similarity=0.9991)
+109.1s 50 
+109.1s 51 Induced subgraph over 4 focal nodes: 4 nodes, 6 edges
+516.6s 52 vLLM server started on http://127.0.0.1:8000/v1 (tp=4)
+516.6s 53 Counter({'fastapi/fastapi': 67, 'Textualize/rich': 48, 'psf/requests': 13, 'encode/httpx': 1})
+516.8s 54 /usr/local/lib/python3.12/dist-packages/google/adk/features/_feature_decorator.py:72: UserWarning: [EXPERIMENTAL] feature FeatureName.AGENT_CONFIG is enabled.
+516.8s 55 check_feature_enabled()
+516.8s 56 /tmp/ipykernel_65/295631071.py:68: UserWarning: [EXPERIMENTAL] EventsCompactionConfig: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+516.8s 57 events_compaction_config=EventsCompactionConfig(
+516.8s 58 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 56ea3ad6-059, creating venv without pip: Command '['/tmp/swegemma_sandbox_56ea3ad6-059_pnyi0y1s/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+516.8s 59 
+516.8s 60 /usr/local/lib/python3.12/dist-packages/google/adk/features/_feature_decorator.py:72: UserWarning: [EXPERIMENTAL] feature FeatureName.AGENT_CONFIG is enabled.
+516.8s 61 check_feature_enabled()
+516.8s 62 /tmp/ipykernel_65/295631071.py:68: UserWarning: [EXPERIMENTAL] EventsCompactionConfig: This feature is experimental and may change or be removed in future versions without notice. It may introduce breaking changes at any time.
+516.8s 63 events_compaction_config=EventsCompactionConfig(
+516.8s 64 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 56ea3ad6-059, creating venv without pip: Command '['/tmp/swegemma_sandbox_56ea3ad6-059_pnyi0y1s/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+516.8s 65 [1/20] Evaluating rich_3180 (Textualize/rich)...
+819.8s 66 WARNING:swegemma.harness.agent_runner:Task rich_3180 agent timed out.
+819.8s 67 
+819.8s 68 WARNING:swegemma.harness.agent_runner:Task rich_3180 agent timed out.
+819.9s 69 WARNING:swegemma.harness.agent_runner:Task rich_3180 completed without explicit submit_patch call and no working tree modifications.
+819.9s 70 
+819.9s 71 WARNING:swegemma.harness.agent_runner:Task rich_3180 completed without explicit submit_patch call and no working tree modifications.
+820.0s 72 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 942c6ccc-68a, creating venv without pip: Command '['/tmp/swegemma_sandbox_942c6ccc-68a_ndmvz1az/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+820.0s 73 
+820.0s 74 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 942c6ccc-68a, creating venv without pip: Command '['/tmp/swegemma_sandbox_942c6ccc-68a_ndmvz1az/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+820.1s 75 -> resolved=False, exit_code=-1, patch_chars=0, tool_calls=11, duration=303.2s
+820.1s 76 [2/20] Evaluating rich_3518 (Textualize/rich)...
+986.0s 77 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 2b6d7e14-319, creating venv without pip: Command '['/tmp/swegemma_sandbox_2b6d7e14-319_4thv5p5_/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+986.0s 78 
+986.0s 79 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 2b6d7e14-319, creating venv without pip: Command '['/tmp/swegemma_sandbox_2b6d7e14-319_4thv5p5_/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+989.0s 80 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 31d16251-7be, creating venv without pip: Command '['/tmp/swegemma_sandbox_31d16251-7be_xtote2cn/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+989.0s 81 
+989.0s 82 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 31d16251-7be, creating venv without pip: Command '['/tmp/swegemma_sandbox_31d16251-7be_xtote2cn/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+989.1s 83 -> resolved=True, exit_code=0, patch_chars=528, tool_calls=28, duration=169.0s
+989.1s 84 [3/20] Evaluating requests_7505 (psf/requests)...
+1198.2s 85 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox dd9c58e4-378, creating venv without pip: Command '['/tmp/swegemma_sandbox_dd9c58e4-378_6lvd1hbc/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1198.2s 86 
+1198.2s 87 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox dd9c58e4-378, creating venv without pip: Command '['/tmp/swegemma_sandbox_dd9c58e4-378_6lvd1hbc/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1273.1s 88 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 8ccaed38-e21, creating venv without pip: Command '['/tmp/swegemma_sandbox_8ccaed38-e21_5mpxzcmq/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1273.1s 89 
+1273.1s 90 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 8ccaed38-e21, creating venv without pip: Command '['/tmp/swegemma_sandbox_8ccaed38-e21_5mpxzcmq/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1273.2s 91 -> resolved=False, exit_code=1, patch_chars=2622, tool_calls=25, duration=284.1s
+1273.2s 92 [4/20] Evaluating rich_3718 (Textualize/rich)...
+1436.5s 93 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 04d69089-ea7, creating venv without pip: Command '['/tmp/swegemma_sandbox_04d69089-ea7_0d44bha6/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1436.5s 94 
+1436.5s 95 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 04d69089-ea7, creating venv without pip: Command '['/tmp/swegemma_sandbox_04d69089-ea7_0d44bha6/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1438.9s 96 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 9baefcae-dda, creating venv without pip: Command '['/tmp/swegemma_sandbox_9baefcae-dda_0nhfgzqo/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1438.9s 97 
+1438.9s 98 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 9baefcae-dda, creating venv without pip: Command '['/tmp/swegemma_sandbox_9baefcae-dda_0nhfgzqo/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1439.0s 99 -> resolved=True, exit_code=0, patch_chars=766, tool_calls=20, duration=165.8s
+1439.0s 100 [5/20] Evaluating rich_3067 (Textualize/rich)...
+1533.5s 101 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 6d76e0f5-543, creating venv without pip: Command '['/tmp/swegemma_sandbox_6d76e0f5-543_5vqrdfgd/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1533.5s 102 
+1533.5s 103 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 6d76e0f5-543, creating venv without pip: Command '['/tmp/swegemma_sandbox_6d76e0f5-543_5vqrdfgd/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1536.0s 104 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 35eaaf63-1ae, creating venv without pip: Command '['/tmp/swegemma_sandbox_35eaaf63-1ae_f91xqcpm/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1536.0s 105 
+1536.0s 106 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 35eaaf63-1ae, creating venv without pip: Command '['/tmp/swegemma_sandbox_35eaaf63-1ae_f91xqcpm/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1536.1s 107 -> resolved=True, exit_code=0, patch_chars=652, tool_calls=16, duration=97.0s
+1536.1s 108 [6/20] Evaluating rich_3772 (Textualize/rich)...
+1838.9s 109 WARNING:swegemma.harness.agent_runner:Task rich_3772 agent timed out.
+1838.9s 110 
+1838.9s 111 WARNING:swegemma.harness.agent_runner:Task rich_3772 agent timed out.
+1838.9s 112 WARNING:swegemma.harness.agent_runner:Task rich_3772 completed without explicit submit_patch call and no working tree modifications.
+1838.9s 113 
+1838.9s 114 WARNING:swegemma.harness.agent_runner:Task rich_3772 completed without explicit submit_patch call and no working tree modifications.
+1839.1s 115 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 664555c7-732, creating venv without pip: Command '['/tmp/swegemma_sandbox_664555c7-732_2z5uvkfy/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1839.1s 116 
+1839.1s 117 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 664555c7-732, creating venv without pip: Command '['/tmp/swegemma_sandbox_664555c7-732_2z5uvkfy/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+1839.2s 118 -> resolved=False, exit_code=-1, patch_chars=0, tool_calls=15, duration=303.1s
+1839.2s 119 [7/20] Evaluating httpx_3672 (encode/httpx)...
+2139.6s 120 WARNING:swegemma.harness.agent_runner:Task httpx_3672 agent timed out.
+2139.6s 121 
+2139.6s 122 WARNING:swegemma.harness.agent_runner:Task httpx_3672 agent timed out.
+2139.7s 123 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 4edbf7bc-986, creating venv without pip: Command '['/tmp/swegemma_sandbox_4edbf7bc-986_4h1vb7ik/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2139.7s 124 
+2139.7s 125 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 4edbf7bc-986, creating venv without pip: Command '['/tmp/swegemma_sandbox_4edbf7bc-986_4h1vb7ik/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2141.8s 126 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 833483c8-604, creating venv without pip: Command '['/tmp/swegemma_sandbox_833483c8-604_mr5heet5/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2141.8s 127 
+2141.8s 128 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 833483c8-604, creating venv without pip: Command '['/tmp/swegemma_sandbox_833483c8-604_mr5heet5/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2141.8s 129 -> resolved=False, exit_code=2, patch_chars=2716, tool_calls=28, duration=302.7s
+2141.8s 130 [8/20] Evaluating rich_3130 (Textualize/rich)...
+2398.4s 131 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox b91b6eb5-178, creating venv without pip: Command '['/tmp/swegemma_sandbox_b91b6eb5-178_xj37wgfl/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2398.4s 132 
+2398.4s 133 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox b91b6eb5-178, creating venv without pip: Command '['/tmp/swegemma_sandbox_b91b6eb5-178_xj37wgfl/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2401.6s 134 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 7418c9fd-e0b, creating venv without pip: Command '['/tmp/swegemma_sandbox_7418c9fd-e0b_mj9n25yj/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2401.6s 135 
+2401.6s 136 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 7418c9fd-e0b, creating venv without pip: Command '['/tmp/swegemma_sandbox_7418c9fd-e0b_mj9n25yj/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2401.7s 137 -> resolved=False, exit_code=1, patch_chars=960, tool_calls=26, duration=259.8s
+2401.7s 138 [9/20] Evaluating fastapi_14616 (fastapi/fastapi)...
+2678.1s 139 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 7c3475b6-dfe, creating venv without pip: Command '['/tmp/swegemma_sandbox_7c3475b6-dfe_9kzno716/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2678.1s 140 
+2678.1s 141 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 7c3475b6-dfe, creating venv without pip: Command '['/tmp/swegemma_sandbox_7c3475b6-dfe_9kzno716/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2681.5s 142 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox c30653bd-422, creating venv without pip: Command '['/tmp/swegemma_sandbox_c30653bd-422_mxfgs5lw/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2681.5s 143 
+2681.5s 144 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox c30653bd-422, creating venv without pip: Command '['/tmp/swegemma_sandbox_c30653bd-422_mxfgs5lw/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2681.6s 145 -> resolved=True, exit_code=0, patch_chars=1014, tool_calls=28, duration=279.8s
+2681.6s 146 [10/20] Evaluating fastapi_14356 (fastapi/fastapi)...
+2974.5s 147 WARNING:swegemma.harness.agent_runner:Task fastapi_14356 agent exceeded turns budget.
+2974.5s 148 
+2974.5s 149 WARNING:swegemma.harness.agent_runner:Task fastapi_14356 agent exceeded turns budget.
+2974.7s 150 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 47b7558d-706, creating venv without pip: Command '['/tmp/swegemma_sandbox_47b7558d-706_igp4uoqp/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2974.7s 151 
+2974.7s 152 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 47b7558d-706, creating venv without pip: Command '['/tmp/swegemma_sandbox_47b7558d-706_igp4uoqp/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2978.1s 153 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 00ab2e97-343, creating venv without pip: Command '['/tmp/swegemma_sandbox_00ab2e97-343_q5lcomd3/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2978.1s 154 
+2978.1s 155 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 00ab2e97-343, creating venv without pip: Command '['/tmp/swegemma_sandbox_00ab2e97-343_q5lcomd3/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+2978.2s 156 -> resolved=False, exit_code=2, patch_chars=734, tool_calls=20, duration=296.5s
+2978.2s 157 [11/20] Evaluating fastapi_14609 (fastapi/fastapi)...
+3232.7s 158 WARNING:swegemma.harness.agent_runner:Task fastapi_14609 agent exceeded turns budget.
+3232.7s 159 
+3232.7s 160 WARNING:swegemma.harness.agent_runner:Task fastapi_14609 agent exceeded turns budget.
+3232.9s 161 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox aa481ac3-9c9, creating venv without pip: Command '['/tmp/swegemma_sandbox_aa481ac3-9c9_9296mst7/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3232.9s 162 
+3232.9s 163 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox aa481ac3-9c9, creating venv without pip: Command '['/tmp/swegemma_sandbox_aa481ac3-9c9_9296mst7/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3236.6s 164 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox bb1d4f02-5f6, creating venv without pip: Command '['/tmp/swegemma_sandbox_bb1d4f02-5f6_hzcynrhm/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3236.6s 165 
+3236.6s 166 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox bb1d4f02-5f6, creating venv without pip: Command '['/tmp/swegemma_sandbox_bb1d4f02-5f6_hzcynrhm/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3236.6s 167 -> resolved=False, exit_code=2, patch_chars=42163, tool_calls=28, duration=258.4s
+3236.6s 168 [12/20] Evaluating rich_3882 (Textualize/rich)...
+3341.7s 169 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 79a3d45d-84c, creating venv without pip: Command '['/tmp/swegemma_sandbox_79a3d45d-84c_gblk0et_/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3341.7s 170 
+3341.7s 171 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 79a3d45d-84c, creating venv without pip: Command '['/tmp/swegemma_sandbox_79a3d45d-84c_gblk0et_/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3344.1s 172 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 681ef00f-310, creating venv without pip: Command '['/tmp/swegemma_sandbox_681ef00f-310_69uhtp54/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3344.1s 173 
+3344.1s 174 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 681ef00f-310, creating venv without pip: Command '['/tmp/swegemma_sandbox_681ef00f-310_69uhtp54/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3344.2s 175 -> resolved=True, exit_code=0, patch_chars=502, tool_calls=16, duration=107.6s
+3344.2s 176 [13/20] Evaluating fastapi_14258 (fastapi/fastapi)...
+3650.4s 177 WARNING:swegemma.harness.agent_runner:Task fastapi_14258 agent timed out.
+3650.4s 178 
+3650.4s 179 WARNING:swegemma.harness.agent_runner:Task fastapi_14258 agent timed out.
+3650.4s 180 WARNING:swegemma.harness.agent_runner:Task fastapi_14258 completed without explicit submit_patch call and no working tree modifications.
+3650.4s 181 
+3650.4s 182 WARNING:swegemma.harness.agent_runner:Task fastapi_14258 completed without explicit submit_patch call and no working tree modifications.
+3650.6s 183 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 3e022901-118, creating venv without pip: Command '['/tmp/swegemma_sandbox_3e022901-118_wbt1430a/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3650.6s 184 
+3650.6s 185 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 3e022901-118, creating venv without pip: Command '['/tmp/swegemma_sandbox_3e022901-118_wbt1430a/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3650.7s 186 -> resolved=False, exit_code=-1, patch_chars=0, tool_calls=17, duration=306.5s
+3650.7s 187 [14/20] Evaluating fastapi_13713 (fastapi/fastapi)...
+3955.7s 188 WARNING:swegemma.harness.agent_runner:Task fastapi_13713 agent timed out.
+3955.7s 189 
+3955.7s 190 WARNING:swegemma.harness.agent_runner:Task fastapi_13713 agent timed out.
+3956.0s 191 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 29817028-cf1, creating venv without pip: Command '['/tmp/swegemma_sandbox_29817028-cf1_pujz3qfx/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3956.0s 192 
+3956.0s 193 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 29817028-cf1, creating venv without pip: Command '['/tmp/swegemma_sandbox_29817028-cf1_pujz3qfx/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3959.3s 194 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 2b67dac5-375, creating venv without pip: Command '['/tmp/swegemma_sandbox_2b67dac5-375_y2rw1yhj/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3959.3s 195 
+3959.3s 196 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 2b67dac5-375, creating venv without pip: Command '['/tmp/swegemma_sandbox_2b67dac5-375_y2rw1yhj/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+3959.4s 197 -> resolved=False, exit_code=2, patch_chars=2855, tool_calls=28, duration=308.6s
+3959.4s 198 [15/20] Evaluating fastapi_14349 (fastapi/fastapi)...
+4264.4s 199 WARNING:swegemma.harness.agent_runner:Task fastapi_14349 agent timed out.
+4264.4s 200 
+4264.4s 201 WARNING:swegemma.harness.agent_runner:Task fastapi_14349 agent timed out.
+4264.6s 202 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 26572cda-295, creating venv without pip: Command '['/tmp/swegemma_sandbox_26572cda-295_jtzldp9y/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+4264.6s 203 
+4264.6s 204 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 26572cda-295, creating venv without pip: Command '['/tmp/swegemma_sandbox_26572cda-295_jtzldp9y/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+4268.0s 205 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 4203c82a-ab5, creating venv without pip: Command '['/tmp/swegemma_sandbox_4203c82a-ab5_h2p4tn9k/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+4268.0s 206 
+4268.0s 207 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 4203c82a-ab5, creating venv without pip: Command '['/tmp/swegemma_sandbox_4203c82a-ab5_h2p4tn9k/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+4268.0s 208 -> resolved=False, exit_code=2, patch_chars=1710, tool_calls=20, duration=308.6s
+4268.0s 209 [16/20] Evaluating fastapi_15800 (fastapi/fastapi)...
+4576.3s 210 WARNING:swegemma.harness.agent_runner:Task fastapi_15800 agent timed out.
+4576.3s 211 
+4576.3s 212 WARNING:swegemma.harness.agent_runner:Task fastapi_15800 agent timed out.
+4576.5s 213 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 5ef64f6b-ab8, creating venv without pip: Command '['/tmp/swegemma_sandbox_5ef64f6b-ab8_cq679613/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+4576.5s 214 
+4576.5s 215 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 5ef64f6b-ab8, creating venv without pip: Command '['/tmp/swegemma_sandbox_5ef64f6b-ab8_cq679613/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+4576.6s 216 -> resolved=False, exit_code=-1, patch_chars=0, tool_calls=28, duration=308.5s
+4576.6s 217 [17/20] Evaluating fastapi_14851 (fastapi/fastapi)...
+4813.0s 218 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox c6b75315-118, creating venv without pip: Command '['/tmp/swegemma_sandbox_c6b75315-118_l2_cq8ch/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+4813.0s 219 
+4813.0s 220 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox c6b75315-118, creating venv without pip: Command '['/tmp/swegemma_sandbox_c6b75315-118_l2_cq8ch/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+4816.4s 221 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 490d6079-cd5, creating venv without pip: Command '['/tmp/swegemma_sandbox_490d6079-cd5_xhnm46h5/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+4816.4s 222 
+4816.4s 223 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 490d6079-cd5, creating venv without pip: Command '['/tmp/swegemma_sandbox_490d6079-cd5_xhnm46h5/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+4816.4s 224 -> resolved=True, exit_code=0, patch_chars=0, tool_calls=28, duration=239.8s
+4816.4s 225 [18/20] Evaluating rich_4070 (Textualize/rich)...
+5119.7s 226 WARNING:swegemma.harness.agent_runner:Task rich_4070 agent timed out.
+5119.7s 227 
+5119.7s 228 WARNING:swegemma.harness.agent_runner:Task rich_4070 agent timed out.
+5119.8s 229 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 4f275284-8a2, creating venv without pip: Command '['/tmp/swegemma_sandbox_4f275284-8a2_5nwmze7z/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+5119.8s 230 
+5119.8s 231 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 4f275284-8a2, creating venv without pip: Command '['/tmp/swegemma_sandbox_4f275284-8a2_5nwmze7z/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+5121.5s 232 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 87fd2229-0e7, creating venv without pip: Command '['/tmp/swegemma_sandbox_87fd2229-0e7_69lddw70/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+5121.5s 233 
+5121.5s 234 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 87fd2229-0e7, creating venv without pip: Command '['/tmp/swegemma_sandbox_87fd2229-0e7_69lddw70/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+5121.6s 235 -> resolved=False, exit_code=1, patch_chars=4355, tool_calls=28, duration=305.1s
+5121.6s 236 [19/20] Evaluating fastapi_14583 (fastapi/fastapi)...
+5427.1s 237 WARNING:swegemma.harness.agent_runner:Task fastapi_14583 agent timed out.
+5427.1s 238 
+5427.1s 239 WARNING:swegemma.harness.agent_runner:Task fastapi_14583 agent timed out.
+5427.4s 240 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox d81041ea-32b, creating venv without pip: Command '['/tmp/swegemma_sandbox_d81041ea-32b_q3x94afe/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+5427.4s 241 
+5427.4s 242 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox d81041ea-32b, creating venv without pip: Command '['/tmp/swegemma_sandbox_d81041ea-32b_q3x94afe/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+5431.6s 243 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 6f0ba6bd-2a7, creating venv without pip: Command '['/tmp/swegemma_sandbox_6f0ba6bd-2a7_fjsflcsq/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+5431.6s 244 
+5431.6s 245 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 6f0ba6bd-2a7, creating venv without pip: Command '['/tmp/swegemma_sandbox_6f0ba6bd-2a7_fjsflcsq/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+5431.7s 246 -> resolved=False, exit_code=2, patch_chars=698, tool_calls=16, duration=310.0s
+5431.7s 247 [20/20] Evaluating rich_2725 (Textualize/rich)...
+5709.0s 248 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 3f656ab9-ffe, creating venv without pip: Command '['/tmp/swegemma_sandbox_3f656ab9-ffe_qtaqbfxs/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+5709.0s 249 
+5709.0s 250 WARNING:swegemma.sandbox.subprocess:ensurepip unavailable in sandbox 3f656ab9-ffe, creating venv without pip: Command '['/tmp/swegemma_sandbox_3f656ab9-ffe_qtaqbfxs/venv/bin/python3', '-m', 'ensurepip', '--upgrade', '--default-pip']' returned non-zero exit status 1.
+5711.4s 251 -> resolved=False, exit_code=1, patch_chars=1603, tool_calls=27, duration=279.9s
+5711.7s 252 Created /kaggle/working/submission.zip (0.00 MiB)
+5717.1s 253 /usr/local/lib/python3.12/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+5717.1s 254 cells[i][c] = re.sub('\\\\\|', '|', cell)
+5717.3s 255 /usr/local/lib/python3.12/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+5717.3s 256 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+5718.2s 257 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+5718.6s 258 [NbConvertApp] Writing 1160966 bytes to __notebook__.ipynb
+5721.5s 259 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+5722.4s 260 [NbConvertApp] Writing 1050330 bytes to __results__.html
