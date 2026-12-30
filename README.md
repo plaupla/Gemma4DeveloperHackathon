@@ -90,8 +90,7 @@ Code is released under the Apache License 2.0; choose "Apache License 2.0" when 
 ```
 @misc{gemma4agenteval2027,
   title  = {Evaluating Gemma 4 Coding Agents with swegemma: Patching, Correctness and Noise Across Four Model Sizes},
-  author = {[Author names]},
+  author = {[Ulfa Octaviani]},
   year   = {2027},
-  note   = {Workshop on Scaling Environments for Agents, ICLR 2027 (submitted)},
 }
 ```
