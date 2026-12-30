@@ -83,14 +83,14 @@ The v3–v7 agents build on the public notebooks [Gemma 4 SuperAgent](https://ww
 
 ## License
 
-Code is released under the Apache License 2.0; choose "Apache License 2.0" when creating the GitHub repository so GitHub adds the licence file. Run logs, traces and the results table are released under CC BY 4.0.
+Code is released under the Apache License 2.0; logs, traces and the results table are released under CC BY 4.0.
 
 ## Citation
 
 ```
 @misc{gemma4agenteval2027,
   title  = {Evaluating Gemma 4 Coding Agents with swegemma: Patching, Correctness and Noise Across Four Model Sizes},
-  author = {[Ulfa Octaviani]},
+  author = {Ulfa Octaviani},
   year   = {2027},
 }
 ```
